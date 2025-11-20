@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <link rel="stylesheet" href="./managementdashboard.css" />
+  </head>
+  <body>
+    <!-- CUSTOMER INFO SIDEBAR -->
+    <aside class="sidebar">
+      <div class="customer-info">
+        <h2>Customer Info</h2>
+        <div class="profile">
+          <img
+            src="./Image/5dfbf539-a31c-4f6f-a565-89180e532f5d.png"
+            alt="Customer"
+          />
+          <div class="profile-details">
+            <h3>Obot, Joseph Aniedi</h3>
+            <span>Premium Customer</span>
+          </div>
+        </div>
+
+        <div class="customer-stats">
+          <div>
+            <h4>32</h4>
+            <span>Orders</span>
+          </div>
+          <div>
+            <h4>4</h4>
+            <span>Pending</span>
+          </div>
+          <div>
+            <h4>$8.2k</h4>
+            <span>Total Spent</span>
+          </div>
+        </div>
+
+        <div class="recent-orders">
+          <h4>Recent Orders</h4>
+          <ul>
+            <li>#ORD-9821</li>
+            <li>#ORD-9820</li>
+            <li>#ORD-9819</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN DASHBOARD -->
+    <main class="main">
+      <div class="main-header">
+        <h1>Order Management</h1>
+        <div class="search-box">
+          <input type="text" placeholder="Search orders..." />
+        </div>
+      </div>
+
+      <section class="order-list">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Date</th>
+              <th>Amount</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Order ID">#ORD-9821</td>
+              <td data-label="Customer">
+                <div class="customer">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/51.jpg"
+                    alt=""
+                  />
+                  <span>Michael Carter</span>
+                </div>
+              </td>
+              <td data-label="Date">Oct 16, 2025</td>
+              <td data-label="Amount">$420.00</td>
+              <td data-label="Status">
+                <span class="status shipped">Shipped</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td data-label="Order ID">#ORD-9820</td>
+              <td data-label="Customer">
+                <div class="customer">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/42.jpg"
+                    alt=""
+                  />
+                  <span>Linda Parker</span>
+                </div>
+              </td>
+              <td data-label="Date">Oct 14, 2025</td>
+              <td data-label="Amount">$210.00</td>
+              <td data-label="Status">
+                <span class="status pending">Pending</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td data-label="Order ID">#ORD-9819</td>
+              <td data-label="Customer">
+                <div class="customer">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/29.jpg"
+                    alt=""
+                  />
+                  <span>Robert Jones</span>
+                </div>
+              </td>
+              <td data-label="Date">Oct 10, 2025</td>
+              <td data-label="Amount">$350.00</td>
+              <td data-label="Status">
+                <span class="status cancelled">Cancelled</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </body>
+</html>
